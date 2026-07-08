@@ -1,0 +1,8 @@
+openai-whisper
+faster-whisper
+paddlespeech
+pandas
+soundfile
+psutil
+nvidia-ml-py
+jiwer

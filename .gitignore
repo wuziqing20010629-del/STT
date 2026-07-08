@@ -1,0 +1,43 @@
+# Conda environments
+envs/
+
+# Model caches
+model_cache/
+.cache/
+.paddlespeech/
+huggingface/
+whisper/
+
+# Audio datasets
+data/**/*.wav
+data/**/*.mp3
+data/**/*.m4a
+data/**/*.flac
+
+# Output files
+outputs/*.csv
+outputs/*.json
+outputs/*.txt
+outputs/*.srt
+outputs/*.vtt
+outputs/*.tsv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VSCode
+.vscode/
+
+# Large model files
+*.pt
+*.bin
+*.safetensors
+*.onnx
+*.model
+*.pdparams
+*.pdmodel
+
+# System files
+.DS_Store
+Thumbs.db
